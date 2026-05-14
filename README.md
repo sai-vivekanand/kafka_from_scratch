@@ -13,12 +13,11 @@ harness and protocol specification.
 - Kafka wire protocol parsing (request/response framing, variable-length encoding)
 - ApiVersions API request/response
 - Fetch API request handling
-- [Add whatever else you actually built — be specific]
+- other things are in progress
 
 ## Architecture
 
-[Brief description of how your code is structured — main loop, connection handling,
-protocol layer, etc. A short paragraph or a few bullets.]
+Updating by adding new things (will update soon)
 
 ## What I learned
 
@@ -26,7 +25,7 @@ protocol layer, etc. A short paragraph or a few bullets.]
   variable-length integers, compact arrays)
 - Patterns for parsing length-prefixed binary protocols in Go
 - TCP server design with concurrent connection handling using goroutines
-- [Anything else specific that stuck with you]
+- wip
 
 ## Running locally
 
