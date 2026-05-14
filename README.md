@@ -1,34 +1,44 @@
-[![progress-banner](https://backend.codecrafters.io/progress/kafka/746415d0-ae91-4c88-9e2c-7b63800db7b7)](https://app.codecrafters.io/users/codecrafters-bot?r=2qF)
+# Kafka from Scratch (Go)
 
-This is a starting point for Go solutions to the
-["Build Your Own Kafka" Challenge](https://codecrafters.io/challenges/kafka).
+A from-scratch implementation of a Kafka broker in Go, built to learn distributed systems
+fundamentals — wire protocol encoding/decoding, TCP socket handling, event loops, and
+request/response framing.
 
-In this challenge, you'll build a toy Kafka clone that's capable of accepting
-and responding to ApiVersions & Fetch API requests. You'll also learn about
-encoding and decoding messages using the Kafka wire protocol. You'll also learn
-about handling the network protocol, event loops, TCP sockets and more.
+Inspired by the CodeCrafters "Build Your Own Kafka" challenge, which provided the test
+harness and protocol specification.
 
-**Note**: If you're viewing this repo on GitHub, head over to
-[codecrafters.io](https://codecrafters.io) to try the challenge.
+## What's implemented
 
-# Passing the first stage
+- TCP server handling concurrent client connections
+- Kafka wire protocol parsing (request/response framing, variable-length encoding)
+- ApiVersions API request/response
+- Fetch API request handling
+- [Add whatever else you actually built — be specific]
 
-The entry point for your Kafka implementation is in `app/main.go`. Study and
-uncomment the relevant code, and push your changes to pass the first stage:
+## Architecture
 
-```sh
-git commit -am "pass 1st stage" # any msg
-git push origin master
-```
+[Brief description of how your code is structured — main loop, connection handling,
+protocol layer, etc. A short paragraph or a few bullets.]
 
-That's all!
+## What I learned
 
-# Stage 2 & beyond
+- How Kafka's binary wire protocol is framed (request headers, correlation IDs,
+  variable-length integers, compact arrays)
+- Patterns for parsing length-prefixed binary protocols in Go
+- TCP server design with concurrent connection handling using goroutines
+- [Anything else specific that stuck with you]
 
-Note: This section is for stages 2 and beyond.
+## Running locally
 
-1. Ensure you have `go (1.22+)` installed locally
-1. Run `./your_program.sh` to run your Kafka broker, which is implemented in
-   `app/main.go`.
-1. Commit your changes and run `git push origin master` to submit your solution
-   to CodeCrafters. Test output will be streamed to your terminal.
+Requires Go 1.22+
+
+\`\`\`bash
+./your_program.sh
+\`\`\`
+
+The broker listens on port 9092 by default.
+
+## Acknowledgment
+
+The challenge structure, test harness, and protocol stages come from
+[CodeCrafters](https://codecrafters.io). The implementation in `app/` is mine.
